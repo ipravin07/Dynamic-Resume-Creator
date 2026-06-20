@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Creator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="resume-builder">
+        <div class="container">
+            <h1>Resume Creator</h1>
+            <div class="resume_container">
+                <form class="inputField">
+                    <input type="text" name="name" placeholder="Your Name" title="Enter Your name">
+                    <input type="text" name="title" placeholder="Title/Sub Heading" title="Enter Title/sub Heading">
+
+                    <textarea name="work_experience" placeholder="Work Experience" cols="40" rows="3"
+                    title="Enter Your Work Experience"></textarea>
+
+                    <textarea name="academic_details" placeholder="Academic Details" 
+                    cols="40" rows="3" title="Enter Your Academic Details"></textarea>
+
+                    <input type="text" name="objective" placeholder="Objective" title="Enter Your Objective">
+
+                    <textarea name="skills" title="Enter Your Skills" 
+                    placeholder="Skills" cols="40" rows="3"></textarea>
+
+                    <textarea name="projects" title="Enter Your Projects" 
+                    placeholder="Projects" cols="40" rows="3"></textarea>
+
+                    <textarea name="achievements" placeholder="Achievements" 
+                    title="Enter Your Achievements" cols="40" rows="3"></textarea>
+
+                    <textarea name="contact" placeholder="Contact" title="Enter Your Contact" 
+                    rows="3" cols="40"></textarea>
+                </form>
+            </div>
+            <p class="credit">Created by <a href="https://www.github.com/ipravin07" target="_blank">
+                Pravin
+            </a></p>
+
+            <p class="tip"></p>
+        </div>
+    </section>
+    <div class="output-container"></div>
+    <button type="button" onclick="hide()">Generate/Edit</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
